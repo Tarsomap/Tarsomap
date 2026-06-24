@@ -17,14 +17,18 @@
 
 ### Sobre
 
-Curso Ciência da Computação na UNIT e atuo como dev fullstack, com foco em front-end moderno (React / Next.js / TypeScript) e back-end em Node e Spring Boot. Gosto de levar projeto até produção — não parar no protótipo — e de trabalhar dentro de um time, com fluxo de PR e code review.
+Curso Ciência da Computação na UNIT e atuo e me aprimoro como dev fullstack. No front-end uso HTML/CSS, Tailwind, Next.js e TypeScript, no back-end, Python, JavaScript e Java, recentemente banco de dados com SQL e tenho certificação foundation em computação em nuvem na Google Cloud Plataform.
+
+Não tenho tecnologia favorita. Estudo o que o projeto pede e o que o mercado está usando, sempre de olho nas ferramentas e novidades da área pra escolher a melhor opção em cada caso.
+
+Uso inteligência artificial no desenvolvimento e no dia a dia. Pra mim é uma ferramenta de produtividade, então continuo estudando a fundo as tecnologias que aplico, pra dominar o que uso e não depender dela como muleta.
 
 **No que estou hoje:**
 
-- 🧭 Liderança técnica de um squad de 11 pessoas no **StoreLab**, projeto para cliente real do varejo (Residência em Software II – UNIT)
-- 🏥 Cofundador da **VitalLink**, healthtech selecionada pelo Programa Centelha Sergipe 2026 (11º lugar)
-- 🤖 Dev fullstack na **Synapse Factory AI**, integrando LLMs (OpenAI) a produtos web
-- 📚 Estudando arquitetura de back-end, boas práticas de API e desenvolvimento assistido por IA (SDD)
+- Liderança técnica de um squad de 11 pessoas no **StoreLab**, projeto para cliente real do varejo (Residência em Software II – UNIT)
+- Cofundador da **VitalLink**, healthtech selecionada pelo Programa Centelha Sergipe 2026 (11º lugar) (iniciativa própria)
+- Dev fullstack na **Synapse Factory AI**, integrando LLMs (OpenAI) a produtos web (iniciativa própria)
+- Estudando arquitetura de back-end, boas práticas de desenvolvimento e API, e desenvolvimento assistido por IA (SDD)
 
 ---
 
@@ -39,7 +43,6 @@ Curso Ciência da Computação na UNIT e atuo como dev fullstack, com foco em fr
 
 **Front-end**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
@@ -47,7 +50,6 @@ Curso Ciência da Computação na UNIT e atuo como dev fullstack, com foco em fr
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
